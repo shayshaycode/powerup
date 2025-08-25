@@ -1,0 +1,71 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lexend Giga', sans-serif; /* Change to match your Canva font if you wish */
+  }
+  
+  body {
+    background-color: #D5C3F6; /* Light lavender */
+    color: #000;              /* Default text color */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* HEADER */
+  .header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #C8ADEB; /* Slightly darker lavender or your choice */
+    padding: 1rem 2rem;
+  }
+  
+.power-up-logo {
+    width: 10%;
+}
+  
+  .menu-icon {
+    font-size: 2rem;
+    cursor: pointer;
+  }
+  .menu-container {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .dropdown-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #ab7bea; /* Slightly darker lavender */
+    min-width: 180px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    text-align: center;
+    font-family: 'Lexend Giga', sans-serif;
+  }
+  
+  .dropdown-menu a {
+    display: block;
+    padding: 10px;
+    color: #000;
+    text-decoration: none;
+  }
+  
+.dropdown-menu a:hover {
+    background-color: #712fcf; /* Darker lavender on hover */
+    border-radius: 8px; /* Slightly rounded corners */
+}
+  
+  /* MAIN CONTENT LAYOUT */
+.main-content {
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center;     /* Center vertically */
+    flex: 1;                 /* Fills remaining vertical space */
+    padding: 2rem;
+}
+  

@@ -1,0 +1,89 @@
+/* Reset & Basic Style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lexend Giga', sans-serif; /* Change to match your Canva font if you wish */
+  }
+  
+
+body {
+    font-family: 'Lexend Giga', sans-serif;
+    background-color: #dccaff; /* Light lavender background; tweak as desired */
+  }
+  
+  /* Main Container Centers Content Vertically & Horizontally */
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+  }
+  
+  /* “POWER UP" logo */
+.power-up-logo {
+    width: 30%;
+    height: auto;
+    margin-bottom: 2rem;
+}
+  
+  
+  /* Button Row for the Two Main Options */
+  .button-row {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  /* Shared Button Style */
+  .big-button,
+  .how-to-play-button {
+    background-color: #000;       /* Black background */
+    color: #c3a5ff;              /* Light lavender text */
+    padding: 1.5rem 2rem;
+    border: none;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 6px 6px 0 #a375ff; /* Purple “offset” shadow */
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+  }
+  
+  /* Make the “How to play” button slightly different if you like */
+  .how-to-play-button {
+    background-color: #c3a5ff;  /* A lighter purple */
+    color: #000;               /* Black text */
+    margin-top: 1rem;
+    box-shadow: 6px 6px 0 #000; /* Purple “offset” shadow */
+
+  }
+  
+  /* Simple Hover/Active Effects */
+  .big-button:hover,
+  .how-to-play-button:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 6px 6px 0 #f62c04; /* change shadow color on hover for effect */
+  }
+  #fullscreenBtn {
+    position: fixed;      /* Fix the button relative to the viewport */
+    bottom: 20px;         /* 20px from the bottom */
+    right: 20px;          /* 20px from the right */
+    z-index: 1000;        /* Ensure it appears above other elements */
+    padding: 1.5rem 2rem;
+    font-size: 1.2rem;
+    background-color: #c3a5ff;  /* A lighter purple */
+    color: #000;               /* Black text */
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 6px 6px 0 #000; /* Purple “offset” shadow */
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+  
+  /* Optional: change background on hover */
+  #fullscreenBtn:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 6px 6px 0 #f62c04; /* change shadow color on hover for effect */
+  }

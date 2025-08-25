@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Power Up - Categories</title>
+    <link rel="stylesheet" href="categories.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header-bar">
+        <div class="logo-area">
+          <img src="power-up-logo.png" alt="Power Up Logo" class="power-up-logo" />
+        </div>
+        <div class="menu-container">
+          <div class="menu-icon" id="menuButton">&#9776;</div> <!-- Hamburger menu -->
+          <div class="dropdown-menu" id="dropdownMenu">
+            <a href="index.html">Go back to Homepage</a>
+          </div>
+        </div>
+      </header>
+    
+    <div class="container">
+        <h1 class="page-title">Categories</h1>
+        <div class="category-container">
+            <p class="category-instructions">Choose short names for the categories of questions you will be asking</p>
+            <div class="categories">
+                <input type="text" class="category-input" placeholder="CATEGORY 1">
+                <input type="text" class="category-input" placeholder="CATEGORY 2">
+                <input type="text" class="category-input" placeholder="CATEGORY 3">
+                <input type="text" class="category-input" placeholder="CATEGORY 4">
+                <input type="text" class="category-input" placeholder="CATEGORY 5">
+            </div>
+        </div>
+        <button id="nextBtn" class="big-button">NEXT</button>
+    </div>
+    <button id="fullscreenBtn">⛶</button>
+
+    <script src="categories.js" defer></script>
+</body>
+</html>
